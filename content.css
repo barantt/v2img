@@ -1,0 +1,48 @@
+/* V2EX截图插件样式 */
+
+/* 防止截图时的样式干扰 */
+.v2ex-capture-mode {
+  position: relative;
+}
+
+.v2ex-capture-mode * {
+  box-sizing: border-box !important;
+}
+
+/* 截图时的高亮效果 */
+.v2ex-capture-highlight {
+  outline: 3px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+  transition: outline 0.3s ease !important;
+}
+
+/* 通知样式增强 */
+@keyframes slideInRight {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+}
+
+#v2ex-capture-notification {
+  animation: slideInRight 0.3s ease;
+}
+
+#v2ex-capture-notification.hiding {
+  animation: slideOutRight 0.3s ease;
+}

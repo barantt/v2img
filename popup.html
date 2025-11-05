@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V2EX页面截图</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="icons/icon48.png" alt="V2EX截图" class="logo-img">
+                <h1>V2EX页面截图</h1>
+            </div>
+        </header>
+
+        <main class="main">
+            <div class="info-card">
+                <p class="description">将V2EX页面内容转换为图片</p>
+                <div class="features">
+                    <div class="feature">
+                        <span class="feature-icon">📸</span>
+                        <span>智能识别帖子内容</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">⚡</span>
+                        <span>快捷键支持</span>
+                    </div>
+                    <div class="feature">
+                        <span class="feature-icon">🎯</span>
+                        <span>右键菜单快速截图</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="options-card">
+                <h3>截图选项</h3>
+                <div class="option-group">
+                    <label>
+                        <input type="radio" name="captureType" value="topic" checked>
+                        <span>帖子内容</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="captureType" value="full">
+                        <span>完整页面</span>
+                    </label>
+                </div>
+                <div class="option-group">
+                    <label>
+                        <input type="checkbox" id="includeHeader" checked>
+                        <span>包含头部信息</span>
+                    </label>
+                </div>
+                <div class="option-group">
+                    <label>
+                        <input type="checkbox" id="highlightArea" checked>
+                        <span>截图前高亮显示</span>
+                    </label>
+                </div>
+                <div class="option-group">
+                    <label>
+                        <input type="checkbox" id="handleCorsImages" checked>
+                        <span>处理跨域图片</span>
+                    </label>
+                </div>
+            </div>
+
+            <button id="captureBtn" class="capture-btn">
+                <span class="btn-icon">📷</span>
+                <span>立即截图</span>
+            </button>
+
+            <div class="shortcuts">
+                <h3>快捷方式</h3>
+                <div class="shortcut-item">
+                    <kbd>Ctrl+Shift+V</kbd>
+                    <span>(Windows/Linux)</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd>Cmd+Shift+V</kbd>
+                    <span>(Mac)</span>
+                </div>
+            </div>
+
+            <div class="tips">
+                <h3>使用提示</h3>
+                <ul>
+                    <li>确保在V2EX网站上使用</li>
+                    <li>截图前会有蓝色高亮提示</li>
+                    <li>图片会自动下载到默认下载目录</li>
+                    <li>文件名包含时间戳，便于管理</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="version">v1.0.0</div>
+            <div class="links">
+                <a href="#" id="helpBtn">帮助</a>
+                <a href="#" id="feedbackBtn">反馈</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
